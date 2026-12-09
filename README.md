@@ -1,3 +1,5 @@
+![Plateforme de messagerie d'entreprise](https://repository-images.githubusercontent.com/1159547074/61428cea-5139-4c35-8166-73ccdf1c07d3)
+
 # Messagerie d'entreprise
 
 Serveur de messagerie de la refonte Ouzbek Global : Postfix et Dovecot en DMZ, comptes virtuels stockés dans MariaDB côté serveurs, accès base par tunnel SSH, filtrage antispam et antivirus.
